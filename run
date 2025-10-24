@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+set -ex
+
+# This is the master script for the capsule. When you click "Reproducible Run", the code in this file will execute.
+#python -u run_experiment_NEW.py "$@"
+
+# The previous version of this file was commented-out and follows below:
+#
+ python run_experiment.py \
+     --scenario S2 \
+     --policy qwra \
+     --N 64 \
+     --T 3600 \
+     --svc-mean 3.0 \
+     --beta 0.1 \
+     --lam 1.0 \
+     --mu 1.0 \
+     --seed 123 \
+     --outdir /results/my_first_run #my_first_run
+# 
+# # The previous version of this file was commented-out and follows below:
+# #
+# # python -u code/run_experiment.py "$@"
+# # 
+# # # The previous version of this file was commented-out and follows below:
+# # #
+# # # python -u run_experiment.py "$@"
+# # # 
+# # # # The previous version of this file was commented-out and follows below:
+# # # #
+# # # # python -u code/run_experiment.py "$@"
+# # # # 
+# # # 
+# # 
+# 
