@@ -1,0 +1,14 @@
+{
+  "scenario": "S2",
+  "policy": "qwra",
+  "N": 64,
+  "T": 3600,
+  "svc_mean": 3.0,
+  "base_rate": 1.0,
+  "beta": 0.1,
+  "lam": 1.0,
+  "mu": 1.0,
+  "dt": 60,
+  "seed": 123,
+  "outdir": "/results/my_first_run"
+}

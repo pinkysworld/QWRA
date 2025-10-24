@@ -1,0 +1,2 @@
+scenario,policy,N,T,svc_mean,base_rate,p99,p95,mean_lat,it_kWh,facility_kWh,CO2_flow_kg
+S2,qwra,64,3600,3.0,1.0,1080.0,840.0,341.789,13.807,16.568,6.072
